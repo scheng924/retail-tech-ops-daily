@@ -2992,5 +2992,17 @@
     "oncall_name": "Olowu, Tolani",
     "snapshot_time": "20:26 UTC",
     "window": "2026-11-27 -> 2026-11-28"
+  },
+  "2026-11-28": {
+    "currently_open": 0,
+    "p1": 0,
+    "p2": 0,
+    "open_problems": 0,
+    "opened": 0,
+    "closed": 0,
+    "on_call_tickets": 0,
+    "oncall_name": "Olowu, Tolani",
+    "snapshot_time": "01:29 UTC",
+    "window": "2026-11-28 -> 2026-11-29"
   }
 }
