@@ -1,19 +1,11 @@
 {
-  "fetched_at": "2026-12-01T10:11:03Z",
+  "fetched_at": "2026-12-02T07:58:43Z",
   "jira": {
     "currently_open": 0,
     "p1": 0,
     "p2": 0,
     "open_problems": 0,
     "trend": [
-      {
-        "date": "25-Nov",
-        "is_today": false,
-        "currently_open": 0,
-        "opened": 0,
-        "closed": 0,
-        "on_call": 0
-      },
       {
         "date": "26-Nov",
         "is_today": false,
@@ -56,6 +48,14 @@
       },
       {
         "date": "1-Dec",
+        "is_today": false,
+        "currently_open": 0,
+        "opened": 0,
+        "closed": 0,
+        "on_call": 0
+      },
+      {
+        "date": "2-Dec",
         "is_today": true,
         "currently_open": 0,
         "opened": 0,
@@ -69,12 +69,12 @@
       "name": "Jacinto, Wayne",
       "initials": "JW",
       "level": "L1 Primary",
-      "since": "2026-12-01T00:00:00Z"
+      "since": "2026-12-02T00:00:00Z"
     },
     "escalation_levels": [
       {
         "level": 1,
-        "name": "Olowu, Tolani"
+        "name": "Jacinto, Wayne"
       },
       {
         "level": 2,
