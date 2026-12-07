@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T09:51:02Z",
+  "fetched_at": "2026-12-07T23:33:43Z",
   "jira": {
     "currently_open": 0,
     "p1": 0,
@@ -66,19 +66,19 @@
   },
   "pagerduty": {
     "current_oncall": {
-      "name": "Jacinto, Wayne",
-      "initials": "JW",
+      "name": "Gulyas, Dom",
+      "initials": "GD",
       "level": "L1 Primary",
       "since": "2026-12-07T00:00:00Z"
     },
     "escalation_levels": [
       {
         "level": 1,
-        "name": "Jacinto, Wayne"
+        "name": "Manders, Sam"
       },
       {
         "level": 2,
-        "name": "Cheng, Simon"
+        "name": "Samantha Yapa"
       },
       {
         "level": 3,
