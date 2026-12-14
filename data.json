@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T05:11:47Z",
+  "fetched_at": "2026-12-14T22:41:24Z",
   "jira": {
     "currently_open": 0,
     "p1": 0,
@@ -66,8 +66,8 @@
   },
   "pagerduty": {
     "current_oncall": {
-      "name": "Gulyas, Dom",
-      "initials": "GD",
+      "name": "Manders, Sam",
+      "initials": "MS",
       "level": "L1 Primary",
       "since": "2026-12-14T00:00:00Z"
     },
@@ -78,7 +78,7 @@
       },
       {
         "level": 2,
-        "name": "Samantha Yapa"
+        "name": "Farrell, Lee"
       },
       {
         "level": 3,
