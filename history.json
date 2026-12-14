@@ -3172,5 +3172,17 @@
     "oncall_name": "Gulyas, Dom",
     "snapshot_time": "14:16 UTC",
     "window": "2026-12-12 -> 2026-12-13"
+  },
+  "2026-12-13": {
+    "currently_open": 0,
+    "p1": 0,
+    "p2": 0,
+    "open_problems": 0,
+    "opened": 0,
+    "closed": 0,
+    "on_call_tickets": 0,
+    "oncall_name": "Gulyas, Dom",
+    "snapshot_time": "05:11 UTC",
+    "window": "2026-12-13 -> 2026-12-14"
   }
 }
