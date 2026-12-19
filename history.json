@@ -3232,5 +3232,17 @@
     "oncall_name": "Manders, Sam",
     "snapshot_time": "22:26 UTC",
     "window": "2026-12-17 -> 2026-12-18"
+  },
+  "2026-12-18": {
+    "currently_open": 0,
+    "p1": 0,
+    "p2": 0,
+    "open_problems": 0,
+    "opened": 0,
+    "closed": 0,
+    "on_call_tickets": 0,
+    "oncall_name": "Manders, Sam",
+    "snapshot_time": "01:30 UTC",
+    "window": "2026-12-18 -> 2026-12-19"
   }
 }
