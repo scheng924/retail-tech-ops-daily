@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T07:41:27Z",
+  "fetched_at": "2026-12-21T17:14:05Z",
   "jira": {
     "currently_open": 0,
     "p1": 0,
@@ -66,19 +66,19 @@
   },
   "pagerduty": {
     "current_oncall": {
-      "name": "Manders, Sam",
-      "initials": "MS",
+      "name": "Jacinto, Wayne",
+      "initials": "JW",
       "level": "L1 Primary",
       "since": "2026-12-21T00:00:00Z"
     },
     "escalation_levels": [
       {
         "level": 1,
-        "name": "Manders, Sam"
+        "name": "Patoc, Jr"
       },
       {
         "level": 2,
-        "name": "Farrell, Lee"
+        "name": "Cheng, Simon"
       },
       {
         "level": 3,
