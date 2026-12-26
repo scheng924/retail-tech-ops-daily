@@ -3316,5 +3316,17 @@
     "oncall_name": "Jacinto, Wayne",
     "snapshot_time": "21:13 UTC",
     "window": "2026-12-24 -> 2026-12-25"
+  },
+  "2026-12-25": {
+    "currently_open": 0,
+    "p1": 0,
+    "p2": 0,
+    "open_problems": 0,
+    "opened": 0,
+    "closed": 0,
+    "on_call_tickets": 0,
+    "oncall_name": "Jacinto, Wayne",
+    "snapshot_time": "01:14 UTC",
+    "window": "2026-12-25 -> 2026-12-26"
   }
 }
