@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T08:10:15Z",
+  "fetched_at": "2026-12-27T15:19:44Z",
   "jira": {
     "currently_open": 0,
     "p1": 0,
@@ -74,7 +74,7 @@
     "escalation_levels": [
       {
         "level": 1,
-        "name": "Patoc, Jr"
+        "name": "Jacinto, Wayne"
       },
       {
         "level": 2,
